@@ -1,0 +1,20 @@
+{
+  "steps": [
+    { "id": "raw_schema", "path": "sql/01-raw/create_raw_tables.sql" },
+    { "id": "raw_descriptions", "path": "sql/01-raw/99_descriptions_raw.sql" },
+    { "id": "raw_load", "path": "sql/01-raw/insert_data_raw_tables.sql" },
+    { "id": "staging_watermark_ddl", "path": "sql/02-staging/00_staging_schemas_and_watermark.sql" },
+    { "id": "stg_customers", "path": "sql/02-staging/stg_customers.sql" },
+    { "id": "stg_loans", "path": "sql/02-staging/stg_loans.sql" },
+    { "id": "stg_installments", "path": "sql/02-staging/stg_installments.sql" },
+    { "id": "stg_payments", "path": "sql/02-staging/stg_payments.sql" },
+    { "id": "seed_watermark", "path": "sql/02-staging/seed_etl_watermark.sql" },
+    { "id": "stg_descriptions", "path": "sql/02-staging/99_descriptions_staging.sql" },
+    { "id": "dm_schema", "path": "sql/03-analytics/00_analytics_schema.sql" },
+    { "id": "dm_fct_payment_applied", "path": "sql/03-analytics/dm_fct_payment_applied.sql" },
+    { "id": "dm_fct_origination_daily", "path": "sql/03-analytics/dm_fct_origination_daily.sql" },
+    { "id": "dm_loan_portfolio_snapshot", "path": "sql/03-analytics/dm_loan_portfolio_snapshot.sql" },
+    { "id": "vw_bi_portfolio_daily", "path": "sql/03-analytics/vw_bi_portfolio_daily.sql" },
+    { "id": "dm_descriptions", "path": "sql/03-analytics/99_descriptions_analytics.sql" }
+  ]
+}
